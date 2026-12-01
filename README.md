@@ -35,9 +35,8 @@ Here are a few tools and languages I have been exposed to and worked with during
 
 ### 📊 Stats
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JohanLindeque&theme=algolia&layout=compact)
+[![JohanLindeque](https://gh-stats.com/api/JohanLindeque?theme=onyx&widgets=name%2Cimpact%2Clanguages%2Cachievements%2Cgrade)](https://gh-stats.com)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=JohanLindeque&show_icons=true&hide=contribs,stars&theme=algolia)
 
 ---
 
